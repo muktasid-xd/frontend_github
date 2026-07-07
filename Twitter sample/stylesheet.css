@@ -1,0 +1,220 @@
+* {
+    color:white;
+}
+
+html {
+    background-color: black;
+}
+
+/* ----- Header ----- */
+
+header {
+    font-family: helvetica , sans-serif;
+}
+
+header > h2 {
+    line-height: 5px;
+}
+
+header > h2 + p {
+    line-height: 13px;
+    color: rgb(113, 118, 123);
+    font-size: 15px;
+}
+
+header img {
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    margin: 5px;
+}
+
+h3 {
+    margin-bottom: 0px;
+}
+
+h3 button {
+    background-color: white;
+    color: black;
+    border-radius: 10%;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+h3 button:hover {
+    background-color: rgb(206, 206, 206);
+}
+
+h4.details, a.details {
+    text-decoration: none;
+    line-height: 0px;
+    margin-top: 13px;
+    font-weight: 250;
+}
+
+h4.details:hover, a.details:hover {
+    text-decoration: underline;
+}
+
+p.details::first-letter {
+    font-weight: bolder;
+}
+
+p.details > a {
+    color: rgb(29, 155, 240);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+p.details > a:hover {
+    text-decoration: underline;
+}
+
+.details {
+    color: rgb(113, 118, 123);
+    font-size: 15px;
+}
+
+
+/* ----- Main ----- */
+
+/* --- select --- */
+
+main {
+    font-family: helvetica , sans-serif;
+}
+
+.select > p {
+    word-spacing: 10px;
+}
+
+.select > p > a {
+    text-decoration: none;    
+}
+
+.select > p > a:hover {
+    text-decoration: underline;
+    color:rgb(188, 188, 188);
+}
+
+/* --- post_section --- */
+
+.post_section h2 {
+    font-weight: 100;
+}
+
+.repost p {
+    color:rgb(139, 140, 141);
+    font-weight: 900;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    word-spacing: 1.2px;
+}
+
+.repost > div > p {
+    letter-spacing: normal;
+}
+
+.repost > p:hover {
+    text-decoration: underline;
+}
+
+.repost > div, .repost > div > p, .repost > p {
+    display: inline;
+}
+
+.profile > img {
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    margin: 5px;  
+}
+
+.profile p, .profile a, .profile img {
+    display: inline-block;
+    vertical-align: middle;    /* Shifts the baseline to the centre/middle of the line */
+}
+
+.profile a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.profile a:hover {
+    text-decoration: underline;
+}
+
+.profile_details {
+    color:rgb(113, 118, 123);
+    text-decoration: none;
+}
+
+.profile {
+    margin: 0px;
+}
+
+.post , .post p {
+    margin: 2px;
+    line-height: 1.5;
+}
+
+.post a {
+    color:rgb(29, 155, 240);
+    text-decoration: none;
+}
+
+.post a:hover {
+    text-decoration: underline;
+}
+
+.post img {
+    height: 275px;
+    width: auto;
+    border-radius: 2%;
+}
+
+.post_interactions {
+    margin-top: 10px;
+}
+
+.post_interactions > div, .post_interactions > div p {
+    display: inline-block;
+    margin: 0px;
+}
+
+.post_interactions > div {
+    margin-right: 50px;
+}
+
+.post_interactions p{
+    color:rgb(113, 118, 123);
+}
+
+.post_interactions > div > p + p {
+    font-size: 13px;
+}
+
+.post_interactions > div:hover p {
+    color:rgb(29, 155, 240);
+}
+
+.post_interactions > div + div:hover p {
+    color: rgb(0, 186, 124);
+}
+
+.post_interactions > div + div + div:hover p {
+    color: rgb(255, 45, 25);
+}
+
+.post_line {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-right:25%;
+    border: none;
+    height: 1px;
+    background-color: rgb(113, 118, 123);
+}
+
+footer {
+    height: 100px;
+}
