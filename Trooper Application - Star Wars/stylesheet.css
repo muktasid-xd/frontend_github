@@ -98,6 +98,7 @@ body {
     color: white;
     margin: 10px;
     border-radius: 10px;
+    transition-duration: 0.3s;
 }
 
 .trooper_box:hover {
