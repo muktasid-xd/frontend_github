@@ -1,0 +1,129 @@
+body {
+    margin: 0px;
+}
+
+header {
+    background-image: url(Assets/grass_bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header h1,h3 {
+    margin-top: 0px;
+    padding-left: 0.3em;
+    color: rgb(226, 228, 219);
+    text-shadow: 1px 1px 20px black;
+}
+
+header h1 {
+    padding-top: 0.5em;
+}
+
+header h3 {
+    padding-bottom: 1em;
+    margin-bottom: 0px;
+}
+
+.seperation-1 {
+    height: 1em;
+    width: 100%;
+    background-color: rgb(208, 216, 216);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    box-shadow: 0px 3px 5px black;
+}
+
+.seperation-2 {
+    height: 1em;
+    width: 100%;
+    background-color: rgb(208, 216, 216);
+    position: relative;
+    z-index: 3;
+    box-shadow: 0px 3px 5px black;
+}
+
+.bodyJar {
+    display: flex;
+    background-color: rgb(104, 104, 104);
+    background-color: rgba(0, 0, 0, 0.4);
+    background-image: url(Assets/wooden_bg.jpg);
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contentJar {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    padding-top: 3em;
+    padding-bottom: 2em;
+}
+
+.card {
+    margin: 2.5vw;
+    border: 2px solid grey;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 2px 2px 10px black;
+    display: inline-flex;
+    flex-direction: column;
+    max-width: 420px;
+    transition: 0.5s;
+}
+
+.card:hover {
+    box-shadow: 2px 2px 20px black;
+    transform: scale(1.01);
+}
+
+.canineName {
+    padding-left: 5%;
+}
+
+.canineName p {
+    font-size: 1.3em;
+}
+
+.card img {
+    align-self: center;
+    width: 90%;
+    height: auto;
+}
+
+.canineInfo {
+    display: flex;
+    justify-content: center;
+}
+
+.canineInfo p {
+    max-width: 90%;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    font-size: 1em;
+    background-color: rgb(7, 0, 73);
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.footerCard {
+    max-width: 200px;
+    margin: 0vw 1vw 0vw 1vw;
+    margin-top: 20px;
+}
+
+.footerListTitle {
+    margin-bottom: 0.2em;
+}
+
+.footerListContent div:hover {
+    text-decoration: underline;
+}
