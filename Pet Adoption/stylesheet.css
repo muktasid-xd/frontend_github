@@ -70,7 +70,7 @@ header h3 {
     border-radius: 10px;
     background-color: rgba(255, 255, 255, 0.5);
     box-shadow: 2px 2px 10px black;
-    display: inline-flex;
+    display: flex;
     flex-direction: column;
     max-width: 420px;
     transition: 0.5s;
@@ -93,15 +93,46 @@ header h3 {
     align-self: center;
     width: 90%;
     height: auto;
+    border: 1px solid black;
+    border-radius: 5px;
 }
 
 .canineInfo {
     display: flex;
     justify-content: center;
+    flex-grow: 1;
 }
 
 .canineInfo p {
     max-width: 90%;
+}
+
+.adoptButtonJar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.adoptButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.3em;
+    margin-bottom: 0.5em;
+    background-color: grey;
+    width: 50%;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: black;
+    border: 0.5px solid rgb(106, 106, 106);
+    border-radius: 10px;
+    box-shadow: 1px 1px 5px black;
+    transition: 0.3s;
+}
+
+.adoptButton:hover {
+    transform: scale(1.01);
+    box-shadow: 1px 1px 10px black;
 }
 
 footer {
