@@ -212,6 +212,10 @@ body {
     color: white;
 }
 
+.badge.black:active {
+    background-color: #1A1A1A;
+}
+
 .sticky-nav-profile {
     background-color: black;
     border-radius: 50%;
